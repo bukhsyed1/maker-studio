@@ -16,7 +16,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:5193. `npm run build` writes a static site to `dist/`. Pushing to `main` publishes it to GitHub Pages.
+Then open http://localhost:5193. `npm run build` writes a static site to `dist/`. Pushing to `main` builds the site, publishes it to GitHub Pages, and pushes the built files to the `site` branch, which Hostinger auto-deploys to printwhatimade.com.
 
 ## Layout
 

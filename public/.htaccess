@@ -1,0 +1,15 @@
+# Hostinger (LiteSpeed/Apache) settings for printwhatimade.com
+ErrorDocument 404 /404.html
+
+AddType application/wasm .wasm
+AddType application/manifest+json .webmanifest
+
+RewriteEngine On
+# Never serve deployment folders such as .git
+RewriteRule (^|/)\.(git|github|claude|builds)(/|$) - [F,L]
+# Always use HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# Send www to the bare domain
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]

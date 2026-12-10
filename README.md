@@ -5,9 +5,9 @@ Print-ready tools for Bambu Lab printers, in one site. Pick a tool from the sele
 - **Drawer organiser:** plan a drawer of Gridfinity bins and baseplates, add two-colour labels, and trace a tool from a photo to cut a pocket that fits it.
 - **Project box:** an electronics enclosure for Arduino, ESP32, Raspberry Pi or a custom board. It has standoffs and connector openings, plus click-to-place LEDs, buttons, glands and displays. You choose a snap or screw lid, vents and mounting.
 
-Both tools export a 3MF that opens in Bambu Studio with plates, printer presets and filament slots already set. Text prints in filament slot 2. The printer you pick is shared between the tools, and the home page reopens the tool you used last.
+Both tools export a 3MF that opens in Bambu Studio with plates, printer presets and filament slots already set. Text prints in filament slot 2. The printer you pick is shared between the tools, and the home page offers a link back to the tool you used last.
 
-Live site: https://printwhatitmade.com (also at https://bukhsyed1.github.io/maker-studio/ until the domain is connected)
+Live site: https://printwhatimade.com
 
 ## Run it locally
 

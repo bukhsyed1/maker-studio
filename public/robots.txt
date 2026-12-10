@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://printwhatitmade.com/sitemap.xml
+Sitemap: https://printwhatimade.com/sitemap.xml

@@ -1,4 +1,4 @@
-// Settings shared by every tool in Maker Studio (kept in this browser only).
+// Settings shared by every tool on Print What I Made (kept in this browser only).
 const PRINTER = 'makerStudio.printer';
 const APP = 'makerStudio.app';
 

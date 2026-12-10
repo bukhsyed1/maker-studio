@@ -1,4 +1,4 @@
-# Maker Studio (prototype)
+# Print What I Made (beta)
 
 Print-ready tools for Bambu Lab printers, in one site. Pick a tool from the selector at the top:
 

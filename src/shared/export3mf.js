@@ -22,7 +22,7 @@ function meshXml(id, mesh) {
 // filament assignments) when Metadata/project_settings.config is missing. MakerLab tools ship a
 // small one naming the system presets; pass it as `settings`.
 export const BAMBU_APP_VERSION = '02.00.00.00';
-export function build3MF({ plates, bed, settings = null, appVersion = BAMBU_APP_VERSION, title = 'Maker Studio export', designer = 'Maker Studio' }) {
+export function build3MF({ plates, bed, settings = null, appVersion = BAMBU_APP_VERSION, title = 'Print What I Made export', designer = 'Print What I Made' }) {
   const files = {};
   const NS = 'xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02" xmlns:BambuStudio="http://schemas.bambulab.com/package/2021" xmlns:p="http://schemas.microsoft.com/3dmanufacturing/production/2015/06"';
   const cols = Math.ceil(Math.sqrt(plates.length));

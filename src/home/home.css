@@ -17,7 +17,11 @@ a { color: var(--accent-d); }
   backdrop-filter: blur(8px); border-bottom: 1px solid var(--line);
 }
 .brand { font-weight: 700; font-size: 18px; color: var(--text); text-decoration: none; display: flex; align-items: center; gap: 8px; }
-.logo { color: var(--accent); font-size: 22px; }
+.logo { width: 34px; height: 34px; flex: none; }
+.word { letter-spacing: -.01em; }
+.word em { font-style: normal; color: var(--accent); }
+.foot-brand { display: inline-flex; align-items: center; gap: 8px; }
+.foot-brand .logo { width: 20px; height: 20px; }
 .top nav { display: flex; align-items: center; gap: 22px; }
 .top nav a:not(.btn) { color: var(--muted); text-decoration: none; font-size: 14px; }
 .top nav a:not(.btn):hover { color: var(--text); }

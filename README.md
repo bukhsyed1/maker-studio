@@ -7,7 +7,7 @@ Print-ready tools for Bambu Lab printers, in one site. Pick a tool from the sele
 
 Both tools export a 3MF that opens in Bambu Studio with plates, printer presets and filament slots already set. Text prints in filament slot 2. The printer you pick is shared between the tools, and the home page reopens the tool you used last.
 
-Live site: https://bukhsyed1.github.io/maker-studio/
+Live site: https://printwhatitmade.com (also at https://bukhsyed1.github.io/maker-studio/ until the domain is connected)
 
 ## Run it locally
 

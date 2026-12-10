@@ -1,0 +1,1 @@
+import"./modulepreload-polyfill-P2Xu9kJm.js";var e=localStorage.getItem(`makerStudio.app`);if(e===`drawer`||e===`box`){let t=document.getElementById(`resume`);t.innerHTML=e===`box`?`Welcome back. <a href="./box.html">Carry on with your project box →</a>`:`Welcome back. <a href="./drawer.html">Carry on with your drawer →</a>`,t.hidden=!1}
